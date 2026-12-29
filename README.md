@@ -1,21 +1,182 @@
-# 💫 About Me:
-🔭 I’m currently working on: AI Dashcam System, building ML models, Society Management System<br>👯 I’m looking to collaborate on: Python projects, AI/ML projects, beginner-friendly open source<br>🤝 I’m looking for help with: Advanced DSA, backend development, system design basics<br>🌱 I’m currently learning: C++, Data Structures & Algorithms, Python (advanced), machine learning basics, Java, Spring, Git Github, Javascript ,AI ML <br>💬 Ask me about: C, C++, Python, AI ML project development, Java Full Stack Development<br>⚡ Fun fact: I build real-world AI systems like dashcam detection as a student 🚀
+<!--
+    Hey there, I'm Soham Sandbhor!
+    Welcome to my GitHub profile.
+    I'm an aspiring Software Development Engineer exploring AI/ML
+    and building practical software and intelligent applications.
+-->
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=header" alt="header"/>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/soham_sandbhor/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/soham-sandbhor-531245356) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@https://medium.com/@sohamsandbhor5) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/SohamSandbhor22) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sohamsandbhor5@gmail.com) 
+<a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4000&pause=500&color=38BDF8&width=650&lines=Hello%2C+I'm+Soham+Sandbhor;Aspiring+Software+Development+Engineer;Backend+Developer+%7C+Java+%26+Spring+Boot;AI%2FML+%26+Generative+AI+Enthusiast" alt="Typing introduction"/>
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SohamFE23&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=SohamFE23&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SohamFE23&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<!--
+    About me
+-->
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### About me
 
----
-[![](https://komarev.com/ghpvc/?username=SohamFE23&icon=0&color=0)](https://visitcount.itsvg.in)
+- 🎓 Electronics & Telecommunication Engineering student at **Ajeenkya D. Y. Patil School of Engineering, Pune** (2023–2027).
+- 💻 Interested in **Software Development, Backend Engineering, and AI/ML roles**.
+- ☕ Building backend applications with **Java, Spring Boot, REST APIs, and SQL**.
+- 🤖 Exploring **Computer Vision, LLMs, RAG, embeddings, and vector databases**.
+- 🧩 Practising Data Structures and Algorithms on LeetCode.
+- 🚀 Enjoy building practical applications that combine software engineering and AI.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!--
+    Experience
+-->
+
+### Experience
+
+**AI/ML Intern — Veino Technologies Pvt. Ltd.**  
+`December 2025 – July 2026`
+
+- Worked on AI/ML and Computer Vision using Python, OpenCV, and YOLO.
+- Developed real-time object detection and image/video processing solutions.
+- Gained hands-on experience in model training, testing, and optimization.
+
+**Python Developer Intern — Sami Infotech**  
+`February 2025 – April 2025`
+
+- Applied Python programming, including the Turtle framework.
+- Created Power BI dashboards using real-world datasets.
+- Automated basic data cleaning and analysis tasks using Python.
+
+<!--
+    Main skills and technologies
+-->
+
+### Main skills
+
+[![My Skills](https://skillicons.dev/icons?i=java,python,cpp,js,spring,mysql,postgres,react,tailwind,html,css,git,github,vscode,postman)](https://skillicons.dev)
+
+**Programming:** Java, Python, C++, JavaScript, SQL  
+**Backend:** Core Java, OOP, JDBC, Servlets, Spring Boot, REST APIs, Maven  
+**Frontend:** React.js, Tailwind CSS  
+**Databases:** MySQL, PostgreSQL  
+**AI/ML:** Machine Learning, Computer Vision, YOLO, OpenCV  
+**Generative AI:** LangChain, RAG, Embeddings, Vector Databases, LLM APIs  
+**Tools:** Git, GitHub, VS Code, Postman, Power BI
+
+### Featured projects
+
+<!-- Add your repository URLs in place of the placeholders when available. -->
+
+**1. Incident Analysis & Fault Determination Engine**  
+`Llama 7B · RAG · Python · LangChain`
+
+- Integrated Llama 7B with a RAG pipeline to analyse dashcam incidents and support driver-fault determination.
+- Incorporated RTO traffic-rule references for liability analysis.
+- Built an end-to-end workflow: dashcam footage → incident extraction → fault determination → insurance-ready reports.
+- Generates reports citing applicable traffic rules to support traceable analysis.
+
+**2. Bank Management System**  
+`Java · Spring Boot · REST APIs · MySQL · Postman`
+
+- Designed a multi-user banking platform with account management and transaction processing.
+- Implemented user login with secure password handling.
+- Added role-based access control for user authorization.
+- Developed backend functionality using Spring Boot, REST APIs, and MySQL.
+
+**3. Movie Discovery Web Application**  
+`React 19 · Vite · Tailwind CSS · Appwrite · OMDb API · JavaScript`
+
+- Developed a responsive movie discovery platform using React 19 and Vite.
+- Integrated OMDb API for real-time movie search.
+- Implemented debounced search inputs to reduce unnecessary API requests.
+- Used Appwrite to track search frequency and display trending movies based on user activity.
+
+<!--
+    Learning and growth
+-->
+
+### Currently studying
+
+[![Learning](https://skillicons.dev/icons?i=docker,aws,typescript)](https://skillicons.dev)
+
+- Data Structures and Algorithms
+- Advanced Java and Spring Boot
+- Backend design and scalable REST APIs
+- Generative AI and LLM application development
+- Machine Learning and Computer Vision
+- Cloud and deployment fundamentals
+
+<!--
+    Achievements
+-->
+
+### Achievements
+
+- Participated in the **ISRO H2S Hackathon**, developing an AI/ML-oriented solution for urban heat mitigation and cooling strategies.
+- Maintained **250+ GitHub contributions** over the past year across software and AI/ML projects.
+- Regularly practise DSA on LeetCode, solving problems involving arrays, strings, linked lists, trees, and other core topics.
+
+<!--
+    GitHub activity
+-->
+
+### GitHub Stats
+
+<div>
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=SohamFE23&show_icons=true&theme=tokyonight&hide_border=true" alt="Soham's GitHub stats"/>
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SohamFE23&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</div>
+
+<!--
+    Fast links to my socials!
+-->
+
+### Connect with me!
+
+<div>
+    <a href="https://www.linkedin.com/in/sohamsandbhor-531245356e/">
+        <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="https://github.com/SohamFE23">
+        <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    </a>
+    <a href="https://leetcode.com/u/soham_sandbhor/">
+        <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+    </a>
+    <a href="mailto:sohamsandbhor5@gmail.com">
+        <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+</div>
+
+<!--
+    Hello, recruiters!
+-->
+
+### Resume
+
+<a href="./Soham_Sandbhor_Resume (2).pdf">
+    <img src="https://img.shields.io/badge/Resume-View%20%2F%20Download-2C5364?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="View or download resume"/>
+</a>
+
+> Upload `Soham_Sandbhor_Resume.pdf` to the root of this GitHub profile repository so the resume link works.
+
+### LeetCode
+
+<a href="https://leetcode.com/u/soham_sandbhor/">
+    <img src="https://img.shields.io/badge/LeetCode-soham__sandbhor-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Soham's LeetCode profile"/>
+</a>
+
+### Looking for opportunities?
+
+I'm interested in **Software Development Engineer, Backend Developer, Java Developer, and AI/ML Engineer** opportunities.
+
+I enjoy solving problems, developing backend systems, and exploring how AI can be applied to real-world products. I'm always open to connecting with developers, recruiters, and people building interesting technology.
+
+**Email:** sohamsandbhor5@gmail.com  
+**LinkedIn:** [sohamsandbhor](https://www.linkedin.com/in/sohamsandbhor-531245356e/)  
+**GitHub:** [SohamFE23](https://github.com/SohamFE23)  
+**LeetCode:** [soham_sandbhor](https://leetcode.com/u/soham_sandbhor/)  
+**Resume:** [View / Download](./Soham_Sandbhor_Resume.pdf)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" alt="footer"/>
+
+<!--
+    Thanks for visiting my profile!
+-->
